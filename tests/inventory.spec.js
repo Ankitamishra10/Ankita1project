@@ -22,7 +22,7 @@ await loginPage.login(users.standardUser.username,users.standardUser.password);
 
 });
 
-//test to find 2 items are in a cart krghieutgi iruguiurgyyfiy 
+//test to find 2 items are in a cart
 test('cart badge updates when adding products', async ({page})=>{
 await inventory.addProductToCart(constant.text.sauceLabsBackPackText)
 await inventory.addProductToCart(constant.text.sauceLabsBikeLightText)
